@@ -1,0 +1,99 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Reliable Road Freight Transport",
+    "subtitle": "Your partner in transport and logistics since 1998",
+    "cta": "Get a quote",
+    "learnMore": "Learn more"
+  },
+  "about": {
+    "title": "About us",
+    "subtitle": "Avtoprevozništvo Roman Brežnik s.p.",
+    "description": "With over 25 years of experience in road freight transport, we provide reliable, safe, and timely transport solutions. Our company, based in Celje, handles cargo transportation across Slovenia and Europe.",
+    "mission": "Our mission is to provide top-quality transport services built on trust, punctuality, and expertise. We treat every order individually and find the best solutions for your needs.",
+    "values": "Our values",
+    "value1": "Reliability",
+    "value1Desc": "We take responsibility for every shipment",
+    "value2": "Expertise",
+    "value2Desc": "Experienced team with years of knowledge",
+    "value3": "Flexibility",
+    "value3Desc": "Solutions tailored to your needs",
+    "cta": "Contact us"
+  },
+  "services": {
+    "title": "Our services",
+    "subtitle": "Comprehensive transport and logistics solutions",
+    "service1": "Road Freight Transport",
+    "service1Desc": "Comprehensive road freight transport services for all types of goods. We have a modern fleet ensuring safe and efficient transportation.",
+    "service2": "International Transport",
+    "service2Desc": "We cover all major European corridors. We operate in EU countries and beyond, offering competitive conditions.",
+    "service3": "Logistics Solutions",
+    "service3Desc": "Optimiže your supply chains with efficient route planning and tailored logistics solutions.",
+    "service4": "Turnkey Transport",
+    "service4Desc": "End-to-end service from cargo pickup to final delivery, including necessary documentation and customs clearance."
+  },
+  "stats": {
+    "years": "Years of experience",
+    "routes": "Happy clients",
+    "countries": "Countries covered",
+    "deliveries": "Deliveries completed"
+  },
+  "contact": {
+    "title": "Contact us",
+    "subtitle": "Call us or send a message",
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone",
+    "message": "Message",
+    "submit": "Send message",
+    "close": "Close",
+    "success": "Message sent successfully!",
+    "address": "Lopata 16, 3000 Celje, Slovenia",
+    "phoneLabel": "Phone:",
+    "emailLabel": "Email:",
+    "idLabel": "VAT ID: SI34086218"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "services": "Services",
+    "links": "Links",
+    "contactInfo": "Contact info",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service"
+  },
+  "aboutPage": {
+    "title": "About us",
+    "heroSubtitle": "Learn our story",
+    "para1": "Avtoprevozništvo Roman Brežnik s.p. is a family business with over 25 years of tradition in road freight transport. Founded in 1998 and based in Celje, we have built trust with numerous satisfied clients over the years.",
+    "para2": "Our fleet is regularly updated and maintained to ensure the highest level of safety and reliability. Each vehicle is equipped with state-of-the-art tracking and monitoring technology.",
+    "para3": "We take pride in our commitment to quality and customer relationships. Every shipment is handled with the same care, regardless of its siže or complexity."
+  },
+  "servicesPage": {
+    "title": "Services",
+    "heroSubtitle": "Comprehensive transport solutions",
+    "desc": "We offer a wide range of transport and logistics services tailored to modern business needs.",
+    "point1": "General cargo transport",
+    "point1Desc": "Transport of various goods in Slovenia and abroad",
+    "point2": "Express delivery",
+    "point2Desc": "Express deliveries for urgent shipments",
+    "point3": "Warehousing",
+    "point3Desc": "Temporary storage of goods by arrangement",
+    "point4": "Customs services",
+    "point4Desc": "Assistance with customs procedures for international transport"
+  },
+  "contactPage": {
+    "title": "Contact",
+    "heroSubtitle": "Get in touch",
+    "getInTouch": "Write to us",
+    "info": "Contact information",
+    "openingHours": "Working hours",
+    "weekdays": "Monday - Friday: 7:00 - 17:00",
+    "saturday": "Saturday: 8:00 - 13:00",
+    "sunday": "Sunday: Closed"
+  }
+}

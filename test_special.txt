@@ -1,0 +1,5 @@
+﻿import type { Metadata } from "next"
+const x = `hello ${name}`
+export default function Test() {
+  return <div>test</div>
+}

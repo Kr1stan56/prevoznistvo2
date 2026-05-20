@@ -1,0 +1,99 @@
+{
+  "nav": {
+    "home": "Domov",
+    "about": "O nas",
+    "services": "Storitve",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "title": "Zanesljiv cestni tovorni prevoz",
+    "subtitle": "Vaš partner v transportu in logistiki že od leta 1998",
+    "cta": "Pridobite ponudbo",
+    "learnMore": "Več o nas"
+  },
+  "about": {
+    "title": "O podjetju",
+    "subtitle": "Avtoprevozništvo Roman Brežnik s.p.",
+    "description": "Z več kot 25-letnimi izkušnjami na področju cestnega tovornega prevoza zagotavljamo zanesljive, varne in pravočasne transportne rešitve. Naše podjetje, s sedežem v Celju, skrbi za prevoz blaga po vsej Sloveniji in Evropi.",
+    "mission": "Naše poslanstvo je zagotavljati vrhunske transportne storitve, ki temeljijo na zaupanju, točnosti in strokovnosti. Vsako naročilo obravnavamo individualno in iščemo najboljše rešitve za vaše potrebe.",
+    "values": "Vrednote",
+    "value1": "Zanesljivost",
+    "value1Desc": "Prevžemamo odgovornost za vsako pošiljko",
+    "value2": "Strokovnost",
+    "value2Desc": "Izkušena ekipa z dolgoletnim znanjem",
+    "value3": "Prilagodljivost",
+    "value3Desc": "Rešitve prilagojene vašim potrebam",
+    "cta": "Kontaktirajte nas"
+  },
+  "services": {
+    "title": "Naše storitve",
+    "subtitle": "Celovite transportne in logistične rešitve",
+    "service1": "Cestni tovorni prevoz",
+    "service1Desc": "Celovite storitve cestnega tovornega prevoza za vse vrste blaga. Razpolagamo s sodobnim voznim parkom, ki zagotavlja varen in učinkovit prevoz.",
+    "service2": "Mednarodni transport",
+    "service2Desc": "Pokrivamo vse glavne evropske koridorje. Izvajamo prevože v države EU in širše ter nudimo konkurenčne pogoje.",
+    "service3": "Logistične rešitve",
+    "service3Desc": "Optimiziramo vaše dobavne verige z učinkovitim načrtovanjem poti in prilagojenimi logističnimi rešitvami.",
+    "service4": "Prevoz na ključ",
+    "service4Desc": "Celostna storitev od prevžema blaga do končne dostave, vključno s potrebno dokumentacijo in carinjenjem."
+  },
+  "stats": {
+    "years": "Let izkušenj",
+    "routes": "Zadovoljnih strank",
+    "countries": "Držav pokritosti",
+    "deliveries": "Opravljenih prevozov"
+  },
+  "contact": {
+    "title": "Kontaktirajte nas",
+    "subtitle": "Pokličite nas ali nam pošljite sporočilo",
+    "name": "Ime in priimek",
+    "email": "E-pošta",
+    "phone": "Telefon",
+    "message": "Sporočilo",
+    "submit": "Pošlji sporočilo",
+    "close": "Zapri",
+    "success": "Sporočilo uspešno poslano!",
+    "address": "Lopata 16, 3000 Celje",
+    "phoneLabel": "Telefon:",
+    "emailLabel": "E-pošta:",
+    "idLabel": "ID DDV: SI34086218"
+  },
+  "footer": {
+    "rights": "Vse pravice pridržane.",
+    "services": "Storitve",
+    "links": "Povezave",
+    "contactInfo": "Kontaktni podatki",
+    "privacy": "Politika zasebnosti",
+    "terms": "Pogoji poslovanja"
+  },
+  "aboutPage": {
+    "title": "O nas",
+    "heroSubtitle": "Spoznajte našo zgodbo",
+    "para1": "Avtoprevozništvo Roman Brežnik s.p. je družinsko podjetje z več kot 25-letno tradicijo na področju cestnega tovornega prometa. Ustanovljeno leta 1998 s sedežem v Celju, smo z leti zgradili zaupanje številnih zadovoljnih strank.",
+    "para2": "Naš vozni park redno posodabljamo in vzdržujemo, da zagotovimo najvišjo raven varnosti in zanesljivosti. Vsako vozilo je opremljeno z najsodobnejšo tehnologijo za sledenje in nadzor.",
+    "para3": "Ponosni smo na našo predanost kakovosti in odnosom s strankami. Vsako pošiljko obravnavamo z enako skrbnostjo, ne glede na njeno velikost ali zahtevnost."
+  },
+  "servicesPage": {
+    "title": "Storitve",
+    "heroSubtitle": "Celovite transportne rešitve",
+    "desc": "Ponujamo širok nabor transportnih in logističnih storitev, prilagojenih potrebam sodobnega poslovanja.",
+    "point1": "Prevoz generalnih tovorov",
+    "point1Desc": "Prevoz raznovrstnega blaga v Sloveniji in tujini",
+    "point2": "Hitra dostava",
+    "point2Desc": "Ekspresne dostave za nujne pošiljke",
+    "point3": "Skladiščenje",
+    "point3Desc": "Začasno skladiščenje blaga po dogovoru",
+    "point4": "Carinske storitve",
+    "point4Desc": "Pomoč pri carinskih postopkih za mednarodne prevože"
+  },
+  "contactPage": {
+    "title": "Kontakt",
+    "heroSubtitle": "Stopite v stik z nami",
+    "getInTouch": "Pišite nam",
+    "info": "Kontaktni podatki",
+    "openingHours": "Delovni čas",
+    "weekdays": "Ponedeljek - Petek: 7:00 - 17:00",
+    "saturday": "Sobota: 8:00 - 13:00",
+    "sunday": "Nedelja: Zaprto"
+  }
+}
